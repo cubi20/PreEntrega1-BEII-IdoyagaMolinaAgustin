@@ -1,0 +1,41 @@
+{
+  "name": "preentrega1-backend-ii",
+  "version": "1.0.0",
+  "description": "Pre-entrega 1 - BE II: Diseño y arquitectura Backend - CRUD de usuarios con autenticación y autorización (bcrypt, Passport y JWT) sobre el ecommerce con Express y MongoDB",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "seed": "node src/seed.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "api",
+    "backend",
+    "mongodb",
+    "mongoose",
+    "passport",
+    "jwt",
+    "bcrypt",
+    "autenticacion",
+    "autorizacion"
+  ],
+  "author": "Agustín Idoyaga Molina",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.4.2",
+    "express": "^4.19.2",
+    "express-handlebars": "^9.0.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.8.0",
+    "mongoose-paginate-v2": "^1.9.5",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "passport-local": "^1.0.0",
+    "socket.io": "^4.8.3"
+  }
+}
